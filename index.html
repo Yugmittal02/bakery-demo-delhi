@@ -2,1112 +2,166 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bakewell Bakery & Fast Food | Premium Bakery in Kota, Rajasthan</title>
-    <meta name="description" content="Bakewell Bakery & Fast Food — Kota's finest bakery offering premium cakes, patties, cookies, pastries, and fast food. Freshly baked daily with love in the heart of Rajasthan.">
-    <meta name="keywords" content="bakery kota, cakes kota, patties, pastries, bakewell bakery, rajasthan bakery, fast food kota">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Edition Cake™ | Fresh & Tasty Custom Cakes | Sultanpuri, Delhi</title>
+    <meta name="description" content="Edition Cake — Premium custom cakes, pastries & bakery treats. Birthday, wedding, theme cakes with home delivery in Sultanpuri, Delhi.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="loader-content">
-            <div class="loader-logo">🍰</div>
-            <div class="loader-text">Bakewell</div>
-            <div class="loader-bar"><div class="loader-fill"></div></div>
-        </div>
-    </div>
+    <div id="preloader"><div class="loader"><div class="loader-icon">🎂</div><div class="loader-text">EDITION CAKE</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
 
-    <!-- Floating Cart Button -->
-    <div id="cart-float" class="cart-float" onclick="toggleCart()">
-        <i class="fas fa-shopping-bag"></i>
-        <span id="cart-count" class="cart-count">0</span>
-    </div>
+    <nav class="navbar" id="navbar"><div class="container nav-inner">
+        <a href="#home" class="nav-logo">
+            <i class="fas fa-birthday-cake"></i>
+            <div><span class="nav-logo-text"><span class="ed">Edition</span> Cake</span><span class="nav-logo-tag">Fresh & Tasty</span></div>
+        </a>
+        <div class="nav-links" id="nav-links">
+            <a href="#home">Home</a><a href="#about">About</a><a href="#catalog">Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+            <a href="https://wa.me/919971975118" class="nav-cta" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+        </div>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div></nav>
 
-    <!-- Cart Sidebar -->
-    <div id="cart-sidebar" class="cart-sidebar">
-        <div class="cart-header">
-            <h3><i class="fas fa-shopping-bag"></i> Your Bag</h3>
-            <button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
-        </div>
-        <div id="cart-items" class="cart-items">
-            <div class="cart-empty">
-                <i class="fas fa-shopping-basket"></i>
-                <p>Your bag is empty</p>
-                <span>Add something delicious!</span>
-            </div>
-        </div>
-        <div id="cart-footer" class="cart-footer" style="display:none;">
-            <div class="cart-total">
-                <span>Total</span>
-                <span id="cart-total-price">₹0</span>
-            </div>
-            <button class="btn-checkout" onclick="checkout()">
-                <i class="fas fa-whatsapp"></i> Order on WhatsApp
-            </button>
-        </div>
-    </div>
-    <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
-
-    <!-- Navigation -->
-    <nav id="navbar" class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <span class="logo-icon">🍰</span>
-                <div class="logo-text">
-                    <span class="logo-name">Bakewell</span>
-                    <span class="logo-tagline">Bakery & Fast Food</span>
-                </div>
-            </a>
-            <ul id="nav-menu" class="nav-menu">
-                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
-                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
-                <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
-                <li><a href="#specials" class="nav-link" data-section="specials">Specials</a></li>
-                <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
-                <li><a href="#testimonials" class="nav-link" data-section="testimonials">Reviews</a></li>
-                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <button class="nav-cart" onclick="toggleCart()">
-                    <i class="fas fa-shopping-bag"></i>
-                    <span id="nav-cart-count" class="nav-cart-count">0</span>
-                </button>
-                <button id="nav-toggle" class="nav-toggle" onclick="toggleMenu()">
-                    <span></span><span></span><span></span>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-bg">
-            <img src="images/hero-banner.png" alt="Bakewell Bakery Fresh Baked Goods">
-        </div>
-        <div class="hero-overlay"></div>
-        <div class="hero-particles" id="hero-particles"></div>
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-img"><img src="images/hero-bg.png" alt="Edition Cake Bakery"></div>
+        <div class="hero-gradient"></div>
+        <div class="float-shape" style="width:350px;height:350px;background:radial-gradient(circle,rgba(216,27,96,.15),transparent);top:10%;left:-8%"></div>
+        <div class="float-shape" style="width:250px;height:250px;background:radial-gradient(circle,rgba(106,27,154,.15),transparent);bottom:15%;right:-5%;animation-delay:3s"></div>
+        <div class="hero-particles" id="particles"></div>
         <div class="hero-content">
-            <div class="hero-badge animate-on-scroll">
-                <i class="fas fa-award"></i> Kota's Favourite Since 2010
+            <div class="hero-badge reveal"><i class="fas fa-award"></i> Premium Bakery in Delhi</div>
+            <div class="hero-script reveal">Welcome to</div>
+            <h1 class="hero-title reveal">Edition Cake</h1>
+            <p class="hero-sub reveal">Custom cakes, pastries & treats crafted with love. From birthday celebrations to grand weddings — we make every moment sweeter.</p>
+            <div class="hero-btns reveal">
+                <a href="#catalog" class="btn-glow primary"><i class="fas fa-birthday-cake"></i> Explore Menu</a>
+                <a href="https://wa.me/919971975118" class="btn-glow whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
             </div>
-            <h1 class="hero-title animate-on-scroll">
-                <span class="hero-script">Welcome to</span>
-                <span class="hero-name">Bakewell</span>
-                <span class="hero-sub">Bakery & Fast Food</span>
-            </h1>
-            <p class="hero-desc animate-on-scroll">
-                Crafting moments of joy with freshly baked cakes, crispy patties, 
-                and artisan bakery delights — right in the heart of Kota, Rajasthan.
-            </p>
-            <div class="hero-btns animate-on-scroll">
-                <a href="#menu" class="btn btn-primary">
-                    <i class="fas fa-utensils"></i> Explore Menu
-                </a>
-                <a href="#contact" class="btn btn-outline">
-                    <i class="fas fa-phone-alt"></i> Order Now
-                </a>
+            <div class="hero-stats reveal">
+                <div class="hero-stat"><div class="hero-stat-num" data-count="500">0+</div><div class="hero-stat-label">Happy Customers</div></div>
+                <div class="hero-stat"><div class="hero-stat-num" data-count="50">0+</div><div class="hero-stat-label">Cake Designs</div></div>
+                <div class="hero-stat"><div class="hero-stat-num" data-count="5">0+</div><div class="hero-stat-label">Years Trust</div></div>
             </div>
-            <div class="hero-stats animate-on-scroll">
-                <div class="hero-stat">
-                    <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
-                    <span class="stat-label">Years of Trust</span>
-                </div>
-                <div class="hero-stat-divider"></div>
-                <div class="hero-stat">
-                    <span class="stat-number" data-count="200">0</span><span class="stat-plus">+</span>
-                    <span class="stat-label">Menu Items</span>
-                </div>
-                <div class="hero-stat-divider"></div>
-                <div class="hero-stat">
-                    <span class="stat-number" data-count="50000">0</span><span class="stat-plus">+</span>
-                    <span class="stat-label">Happy Customers</span>
-                </div>
-            </div>
-        </div>
-        <div class="hero-scroll">
-            <a href="#about"><i class="fas fa-chevron-down"></i></a>
         </div>
     </section>
 
-    <!-- Marquee Strip -->
-    <div class="marquee-strip">
-        <div class="marquee-content">
-            <span>🍰 Freshly Baked Daily</span>
-            <span>🥐 Premium Patties</span>
-            <span>🎂 Custom Cakes</span>
-            <span>🍪 Artisan Cookies</span>
-            <span>🧁 Designer Cupcakes</span>
-            <span>🍞 Fresh Bread</span>
-            <span>🥮 Kachori & Samosa</span>
-            <span>☕ Hot Beverages</span>
-            <span>🍰 Freshly Baked Daily</span>
-            <span>🥐 Premium Patties</span>
-            <span>🎂 Custom Cakes</span>
-            <span>🍪 Artisan Cookies</span>
-            <span>🧁 Designer Cupcakes</span>
-            <span>🍞 Fresh Bread</span>
-            <span>🥮 Kachori & Samosa</span>
-            <span>☕ Hot Beverages</span>
+    <div class="marquee-strip"><div class="marquee-track">
+        <span>🎂 Custom Cakes</span><span>🧁 Cupcakes</span><span>🎉 Birthday Special</span><span>💍 Wedding Cakes</span><span>📸 Photo Cakes</span><span>🦸 Theme Cakes</span><span>🍰 Fresh Pastries</span><span>🎁 Gift Boxes</span>
+        <span>🎂 Custom Cakes</span><span>🧁 Cupcakes</span><span>🎉 Birthday Special</span><span>💍 Wedding Cakes</span><span>📸 Photo Cakes</span><span>🦸 Theme Cakes</span><span>🍰 Fresh Pastries</span><span>🎁 Gift Boxes</span>
+    </div></div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about"><div class="container">
+        <div class="section-label reveal"><span class="label-line"></span><span>Our Story</span><span class="label-line"></span></div>
+        <h2 class="section-title reveal">A Legacy of <span class="hl">Taste</span> & Tradition</h2>
+        <p class="section-desc reveal">Same heavenly taste you loved at Bake In Heaven, now with a fresh new look!</p>
+        <div class="story-grid">
+            <div class="story-img-wrap reveal">
+                <img src="images/pastry-display.png" alt="Edition Cake Shop">
+                <div class="story-badge"><span class="num">5+</span><span class="txt">Years of<br>Excellence</span></div>
+            </div>
+            <div class="story-text reveal">
+                <h3>Bake In Heaven is now <span class="hl">Edition Cake™</span></h3>
+                <p>Located in the heart of Friends Enclave, Sultanpuri, we've been serving Delhi's sweetest delights for years. Our expert bakers pour love and creativity into every creation.</p>
+                <p>Whether it's a themed birthday cake, an elegant wedding centerpiece, or a simple box of cupcakes — we craft each one with premium ingredients and artistic passion.</p>
+                <div class="story-features">
+                    <div class="story-feat"><div class="story-feat-icon">🎨</div><h4>Custom Design</h4><p>Any theme you imagine</p></div>
+                    <div class="story-feat"><div class="story-feat-icon">🌿</div><h4>100% Fresh</h4><p>Baked daily with love</p></div>
+                    <div class="story-feat"><div class="story-feat-icon">🚚</div><h4>Home Delivery</h4><p>Right to your door</p></div>
+                </div>
+            </div>
+        </div>
+    </div></section>
+
+    <!-- CATALOG -->
+    <section class="section catalog" id="catalog"><div class="container">
+        <div class="section-label reveal"><span class="label-line"></span><span>Our Menu</span><span class="label-line"></span></div>
+        <h2 class="section-title reveal">Signature <span class="hl">Creations</span></h2>
+        <p class="section-desc reveal">From classic favourites to stunning designer cakes — every creation is a masterpiece</p>
+        <div class="catalog-grid">
+            <div class="cake-card reveal"><div class="cake-img"><img src="images/chocolate-truffle.png" alt="Chocolate Truffle"><div class="cake-img-overlay"></div><div class="cake-badge hot">⭐ Bestseller</div></div><div class="cake-body"><h3 class="cake-name">Premium Chocolate Truffle</h3><p class="cake-desc">Rich dark chocolate layers with glossy ganache & gold leaf</p><div class="cake-footer"><div class="cake-price">₹650 <small>/500g</small></div><button class="cake-order" onclick="orderCake('Premium Chocolate Truffle','650')"><i class="fab fa-whatsapp"></i> Order</button></div></div></div>
+
+            <div class="cake-card reveal reveal-delay-1"><div class="cake-img"><img src="images/birthday-cake.png" alt="Birthday Cake"><div class="cake-img-overlay"></div><div class="cake-badge new">🆕 New</div></div><div class="cake-body"><h3 class="cake-name">Designer Birthday Cake</h3><p class="cake-desc">Custom toppers, drip icing, berries & sparklers</p><div class="cake-footer"><div class="cake-price">₹1,200 <small>/1kg</small></div><button class="cake-order" onclick="orderCake('Designer Birthday Cake','1200')"><i class="fab fa-whatsapp"></i> Order</button></div></div></div>
+
+            <div class="cake-card reveal reveal-delay-2"><div class="cake-img"><img src="images/photo-cake.png" alt="Photo Cake"><div class="cake-img-overlay"></div></div><div class="cake-body"><h3 class="cake-name">Custom Photo Cake</h3><p class="cake-desc">Edible HD photo prints on fresh cream with message</p><div class="cake-footer"><div class="cake-price">₹750 <small>/500g</small></div><button class="cake-order" onclick="orderCake('Custom Photo Cake','750')"><i class="fab fa-whatsapp"></i> Order</button></div></div></div>
+
+            <div class="cake-card reveal"><div class="cake-img"><img src="images/wedding-cake.png" alt="Wedding Cake"><div class="cake-img-overlay"></div><div class="cake-badge hot">💎 Premium</div></div><div class="cake-body"><h3 class="cake-name">Elegant Wedding Cake</h3><p class="cake-desc">Multi-tier with sugar flowers & pearl accents</p><div class="cake-footer"><div class="cake-price">₹2,500 <small>/2kg</small></div><button class="cake-order" onclick="orderCake('Elegant Wedding Cake','2500')"><i class="fab fa-whatsapp"></i> Order</button></div></div></div>
+
+            <div class="cake-card reveal reveal-delay-1"><div class="cake-img"><img src="images/baby-shower-cake.png" alt="Baby Shower"><div class="cake-img-overlay"></div></div><div class="cake-body"><h3 class="cake-name">Baby Shower Special</h3><p class="cake-desc">Adorable pastel designs with cute fondant art</p><div class="cake-footer"><div class="cake-price">₹900 <small>/1kg</small></div><button class="cake-order" onclick="orderCake('Baby Shower Cake','900')"><i class="fab fa-whatsapp"></i> Order</button></div></div></div>
+
+            <div class="cake-card reveal reveal-delay-2"><div class="cake-img"><img src="images/cupcake-box.png" alt="Cupcakes"><div class="cake-img-overlay"></div><div class="cake-badge new">🎁 Gift</div></div><div class="cake-body"><h3 class="cake-name">Cupcake Gift Box</h3><p class="cake-desc">Box of 6 premium cupcakes with swirl frosting</p><div class="cake-footer"><div class="cake-price">₹350 <small>/box</small></div><button class="cake-order" onclick="orderCake('Cupcake Gift Box','350')"><i class="fab fa-whatsapp"></i> Order</button></div></div></div>
+        </div>
+    </div></section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery"><div class="container">
+        <div class="section-label reveal"><span class="label-line"></span><span>Gallery</span><span class="label-line"></span></div>
+        <h2 class="section-title reveal">Sweet <span class="hl">Moments</span></h2>
+        <p class="section-desc reveal">A glimpse into the delicious world of Edition Cake</p>
+        <div class="gallery-grid reveal">
+            <div class="gallery-item tall"><img src="images/wedding-cake.png" alt="Wedding"><div class="gallery-hover"><span>Wedding Cakes</span><small>Elegant multi-tier designs</small></div></div>
+            <div class="gallery-item"><img src="images/chocolate-truffle.png" alt="Truffle"><div class="gallery-hover"><span>Chocolate Truffle</span><small>Rich & decadent</small></div></div>
+            <div class="gallery-item"><img src="images/cupcake-box.png" alt="Cupcakes"><div class="gallery-hover"><span>Cupcake Box</span><small>Perfect for gifting</small></div></div>
+            <div class="gallery-item wide"><img src="images/pastry-display.png" alt="Shop"><div class="gallery-hover"><span>Our Shop</span><small>Friends Enclave, Sultanpuri</small></div></div>
+            <div class="gallery-item"><img src="images/baby-shower-cake.png" alt="Baby"><div class="gallery-hover"><span>Baby Shower</span><small>Adorable designs</small></div></div>
+            <div class="gallery-item"><img src="images/birthday-cake.png" alt="Birthday"><div class="gallery-hover"><span>Birthday Special</span><small>Make it memorable</small></div></div>
+            <div class="gallery-item"><img src="images/photo-cake.png" alt="Photo"><div class="gallery-hover"><span>Photo Cakes</span><small>Personalized prints</small></div></div>
+        </div>
+    </div></section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews"><div class="container">
+        <div class="section-label reveal"><span class="label-line"></span><span>Reviews</span><span class="label-line"></span></div>
+        <h2 class="section-title reveal">What Our <span class="hl">Customers</span> Say</h2>
+        <p class="section-desc reveal">Hear from our happy customers</p>
+        <div class="testi-wrap">
+            <div class="testi-card reveal"><div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testi-text">"Ordered a superhero cake for my son's birthday — absolutely stunning! The design was perfect and the taste was amazing. Edition Cake is our go-to bakery now!"</p><div class="testi-author"><div class="testi-avatar">RK</div><div><div class="testi-name">Rahul Kumar</div><div class="testi-role">Sultanpuri, Delhi</div></div></div></div>
+            <div class="testi-card reveal reveal-delay-1"><div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testi-text">"The photo cake they made for our anniversary was so beautiful we almost didn't want to cut it! Amazing quality and great price."</p><div class="testi-author"><div class="testi-avatar">PS</div><div><div class="testi-name">Priya Sharma</div><div class="testi-role">Friends Enclave</div></div></div></div>
+            <div class="testi-card reveal reveal-delay-2"><div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><p class="testi-text">"Best cakes in the area! We've been ordering since they were Bake In Heaven. Same great taste with an even better look now!"</p><div class="testi-author"><div class="testi-avatar">AV</div><div><div class="testi-name">Amit Verma</div><div class="testi-role">Regular Customer</div></div></div></div>
+        </div>
+    </div></section>
+
+    <!-- CTA -->
+    <div class="cta-banner">
+        <h2 class="reveal">Want a Custom Cake for Your Special Day?</h2>
+        <p class="reveal">Photo cakes, theme cakes, designer cakes — we bring your imagination to life! Just WhatsApp us your idea.</p>
+        <div class="cta-btns reveal">
+            <a href="https://wa.me/919971975118?text=Hi%20Edition%20Cake!%20I%20want%20to%20order%20a%20custom%20cake" class="btn-glow whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+            <a href="tel:+919971975118" class="btn-glow outline"><i class="fas fa-phone-alt"></i> Call Us</a>
         </div>
     </div>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-images animate-on-scroll">
-                    <div class="about-img-main">
-                        <img src="images/shop-front.jpg" alt="Bakewell Bakery Shop Front">
-                    </div>
-                    <div class="about-img-secondary">
-                        <img src="images/interior.png" alt="Bakewell Bakery Interior">
-                    </div>
-                    <div class="about-experience-badge">
-                        <span class="exp-number">15+</span>
-                        <span class="exp-text">Years of<br>Excellence</span>
-                    </div>
-                </div>
-                <div class="about-content animate-on-scroll">
-                    <div class="section-label">
-                        <span class="label-line"></span>
-                        <span>Our Story</span>
-                    </div>
-                    <h2 class="section-title">A Legacy of <span class="highlight">Taste</span> & Tradition</h2>
-                    <p class="about-text">
-                        Nestled in the vibrant city of <strong>Kota, Rajasthan</strong>, Bakewell Bakery & Fast Food 
-                        has been a cherished part of the community since 2010. What started as a small bakery with a 
-                        big dream has grown into Kota's most beloved destination for premium baked goods and fast food.
-                    </p>
-                    <p class="about-text">
-                        Every item at Bakewell is crafted with the finest ingredients, time-honoured recipes, and a 
-                        dash of Rajasthani warmth. From our signature cakes that make celebrations magical, to our 
-                        crispy patties perfect for an evening chai, we pour love into every bite.
-                    </p>
-                    <div class="about-features">
-                        <div class="about-feature">
-                            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
-                            <div>
-                                <h4>Fresh Ingredients</h4>
-                                <p>100% pure & fresh ingredients sourced daily</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
-                            <div class="feature-icon"><i class="fas fa-certificate"></i></div>
-                            <div>
-                                <h4>FSSAI Certified</h4>
-                                <p>Licensed & hygiene certified bakery</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
-                            <div class="feature-icon"><i class="fas fa-heart"></i></div>
-                            <div>
-                                <h4>Made with Love</h4>
-                                <p>Handcrafted by passionate bakers</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
-                            <div class="feature-icon"><i class="fas fa-truck"></i></div>
-                            <div>
-                                <h4>Fast Delivery</h4>
-                                <p>Home delivery across Kota city</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- CONTACT -->
+    <section class="section contact" id="contact"><div class="container">
+        <div class="section-label reveal"><span class="label-line"></span><span>Visit Us</span><span class="label-line"></span></div>
+        <h2 class="section-title reveal">Get In <span class="hl">Touch</span></h2>
+        <p class="section-desc reveal">Visit our shop or reach out on WhatsApp</p>
+        <div class="contact-grid">
+            <div class="contact-card reveal"><div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div><h4>Our Location</h4><p>Shop No.4, East, Main Road,<br>Friends Enclave, Sultanpuri,<br>Delhi, 110086</p></div>
+            <div class="contact-card reveal reveal-delay-1"><div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div><h4>Call / WhatsApp</h4><p><a href="tel:+919971975118" style="font-size:18px;font-weight:800">099719 75118</a><br><br><a href="https://wa.me/919971975118" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:50px;background:linear-gradient(135deg,#25D366,#128C7E);color:white;font-size:12px;font-weight:600" target="_blank"><i class="fab fa-whatsapp"></i> Chat Now</a></p></div>
+            <div class="contact-card reveal reveal-delay-2"><div class="contact-card-icon"><i class="fas fa-clock"></i></div><h4>Opening Hours</h4><p>Open Daily till <strong>10:30 PM</strong><br><br><span style="display:inline-block;background:linear-gradient(135deg,#E8F5E9,#C8E6C9);color:#2E7D32;padding:4px 12px;border-radius:50px;font-size:10px;font-weight:700">✓ Dine-in · Takeaway · Delivery</span></p></div>
         </div>
-    </section>
-
-    <!-- Menu Section -->
-    <section id="menu" class="menu">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <div class="section-label center">
-                    <span class="label-line"></span>
-                    <span>Our Menu</span>
-                    <span class="label-line"></span>
-                </div>
-                <h2 class="section-title center">Delicious <span class="highlight">Offerings</span></h2>
-                <p class="section-desc">From traditional favourites to modern creations — discover what makes Bakewell special</p>
-            </div>
-
-            <!-- Menu Category Tabs -->
-            <div class="menu-tabs animate-on-scroll">
-                <button class="menu-tab active" data-category="all" onclick="filterMenu('all', this)">
-                    <i class="fas fa-border-all"></i> All Items
-                </button>
-                <button class="menu-tab" data-category="cakes" onclick="filterMenu('cakes', this)">
-                    <i class="fas fa-birthday-cake"></i> Cakes
-                </button>
-                <button class="menu-tab" data-category="patties" onclick="filterMenu('patties', this)">
-                    <i class="fas fa-bread-slice"></i> Patties & Puffs
-                </button>
-                <button class="menu-tab" data-category="bakery" onclick="filterMenu('bakery', this)">
-                    <i class="fas fa-cookie"></i> Bakery Items
-                </button>
-                <button class="menu-tab" data-category="snacks" onclick="filterMenu('snacks', this)">
-                    <i class="fas fa-drumstick-bite"></i> Snacks & Fast Food
-                </button>
-                <button class="menu-tab" data-category="beverages" onclick="filterMenu('beverages', this)">
-                    <i class="fas fa-coffee"></i> Beverages
-                </button>
-            </div>
-
-            <!-- Menu Grid -->
-            <div id="menu-grid" class="menu-grid">
-                <!-- Cakes -->
-                <div class="menu-card animate-on-scroll" data-category="cakes">
-                    <div class="menu-card-img">
-                        <img src="images/chocolate-cake.png" alt="Chocolate Truffle Cake">
-                        <div class="menu-card-badge bestseller">Bestseller</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Chocolate Truffle Cake', 599, 'images/chocolate-cake.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Chocolate Truffle Cake</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Rich Belgian chocolate layers with truffle ganache</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹599 <small>/ 500g</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.9
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="cakes">
-                    <div class="menu-card-img">
-                        <img src="images/barbie-cake.png" alt="Designer Barbie Cake">
-                        <div class="menu-card-badge new">New</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Designer Barbie Cake', 1299, 'images/barbie-cake.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Designer Barbie Cake</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Custom designer cake with premium fondant work</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹1,299 <small>/ 1kg</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 5.0
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="cakes">
-                    <div class="menu-card-img">
-                        <img src="images/cake-display.png" alt="Black Forest Cake">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Black Forest Cake', 499, 'images/cake-display.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Black Forest Cake</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Classic chocolate layers with cherry and cream</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹499 <small>/ 500g</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.8
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="cakes">
-                    <div class="menu-card-img">
-                        <img src="images/pastries.png" alt="Butterscotch Cake">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Butterscotch Cake', 549, 'images/pastries.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Butterscotch Cake</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Creamy butterscotch with caramel crunch topping</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹549 <small>/ 500g</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.7
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Patties & Puffs -->
-                <div class="menu-card animate-on-scroll" data-category="patties">
-                    <div class="menu-card-img">
-                        <img src="images/patties.png" alt="Veg Patties">
-                        <div class="menu-card-badge bestseller">Bestseller</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Veg Patties (2 pcs)', 60, 'images/patties.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Veg Patties</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Golden crispy puff pastry with spiced potato filling</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹60 <small>/ 2 pcs</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.8
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="patties">
-                    <div class="menu-card-img">
-                        <img src="images/patties.png" alt="Paneer Puff">
-                        <div class="menu-card-badge new">Popular</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Paneer Puff', 50, 'images/patties.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Paneer Puff</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Flaky pastry filled with seasoned paneer & spices</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹50 <small>/ pc</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.7
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="patties">
-                    <div class="menu-card-img">
-                        <img src="images/samosa.png" alt="Pizza Puff">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Pizza Puff', 45, 'images/samosa.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Pizza Puff</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Cheesy pizza filling in crispy golden puff pastry</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹45 <small>/ pc</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.6
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Bakery Items -->
-                <div class="menu-card animate-on-scroll" data-category="bakery">
-                    <div class="menu-card-img">
-                        <img src="images/cookies.png" alt="Assorted Cookies">
-                        <div class="menu-card-badge bestseller">Bestseller</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Assorted Cookies Box', 250, 'images/cookies.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Assorted Cookies Box</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Premium mix of butter, chocolate chip & almond cookies</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹250 <small>/ 250g</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.9
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="bakery">
-                    <div class="menu-card-img">
-                        <img src="images/bread.png" alt="Fresh Bread">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Fresh Whole Wheat Bread', 45, 'images/bread.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Fresh Whole Wheat Bread</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Soft, fresh bread baked daily — perfect for breakfast</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹45 <small>/ loaf</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.8
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="bakery">
-                    <div class="menu-card-img">
-                        <img src="images/pastries.png" alt="Cream Roll">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Cream Roll', 35, 'images/pastries.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Cream Roll</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Flaky pastry roll filled with fresh whipped cream</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹35 <small>/ pc</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.5
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="bakery">
-                    <div class="menu-card-img">
-                        <img src="images/pastries.png" alt="Fan Pastry">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Fan Pastry', 30, 'images/pastries.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Fan Pastry</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Classic Indian bakery fan-shaped sweet pastry</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹30 <small>/ pc</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.4
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Snacks & Fast Food -->
-                <div class="menu-card animate-on-scroll" data-category="snacks">
-                    <div class="menu-card-img">
-                        <img src="images/samosa.png" alt="Samosa">
-                        <div class="menu-card-badge bestseller">Bestseller</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Samosa (2 pcs)', 40, 'images/samosa.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Samosa</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Crispy golden samosa with spiced potato filling & chutney</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹40 <small>/ 2 pcs</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.9
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="snacks">
-                    <div class="menu-card-img">
-                        <img src="images/samosa.png" alt="Kachori">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Raj Kachori', 50, 'images/samosa.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Raj Kachori</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Crunchy kachori filled with moong dal & served with chutney</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹50 <small>/ pc</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.7
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="snacks">
-                    <div class="menu-card-img">
-                        <img src="images/snacks-display.jpg" alt="Snacks & Chips">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Chips & Snacks Combo', 99, 'images/snacks-display.jpg')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Chips & Snacks</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Wide range of branded chips, namkeen & packaged snacks</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹20 <small>onwards</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.5
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Beverages -->
-                <div class="menu-card animate-on-scroll" data-category="beverages">
-                    <div class="menu-card-img">
-                        <img src="images/interior.png" alt="Hot Beverages">
-                        <div class="menu-card-badge new">Popular</div>
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Masala Chai', 30, 'images/interior.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Masala Chai</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Authentic Rajasthani masala chai with aromatic spices</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹30 <small>/ cup</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.8
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="menu-card animate-on-scroll" data-category="beverages">
-                    <div class="menu-card-img">
-                        <img src="images/interior.png" alt="Cold Coffee">
-                        <div class="menu-card-overlay">
-                            <button class="btn-add-cart" onclick="addToCart('Cold Coffee', 80, 'images/interior.png')">
-                                <i class="fas fa-plus"></i> Add to Bag
-                            </button>
-                        </div>
-                    </div>
-                    <div class="menu-card-info">
-                        <div class="menu-card-top">
-                            <h3>Cold Coffee</h3>
-                            <span class="menu-badge veg"><i class="fas fa-circle"></i></span>
-                        </div>
-                        <p>Creamy blended cold coffee with ice cream topping</p>
-                        <div class="menu-card-bottom">
-                            <span class="menu-price">₹80 <small>/ glass</small></span>
-                            <div class="menu-rating">
-                                <i class="fas fa-star"></i> 4.6
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="map-wrap reveal" style="margin-top:36px">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3499.5!2d77.0591!3d28.7057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sFriends%20Enclave%2C%20Sultanpuri%2C%20Delhi%20110086!5e0!3m2!1sen!2sin" width="100%" height="320" style="border:0" allowfullscreen loading="lazy" title="Edition Cake Location"></iframe>
         </div>
-    </section>
+    </div></section>
 
-    <!-- Specials Section -->
-    <section id="specials" class="specials">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <div class="section-label center">
-                    <span class="label-line"></span>
-                    <span>Today's Specials</span>
-                    <span class="label-line"></span>
-                </div>
-                <h2 class="section-title center">Don't Miss Our <span class="highlight">Signature</span> Picks</h2>
-            </div>
-            <div class="specials-grid">
-                <div class="special-card special-card-large animate-on-scroll">
-                    <img src="images/chocolate-cake.png" alt="Custom Birthday Cakes">
-                    <div class="special-overlay">
-                        <div class="special-tag">🎂 Custom Orders</div>
-                        <h3>Custom Birthday & Wedding Cakes</h3>
-                        <p>Get your dream cake designed by our expert bakers. Photo cakes, theme cakes, and more!</p>
-                        <a href="#contact" class="btn btn-primary btn-sm">
-                            <i class="fas fa-phone-alt"></i> Enquire Now
-                        </a>
-                    </div>
-                </div>
-                <div class="special-card animate-on-scroll">
-                    <img src="images/patties.png" alt="Party Packs">
-                    <div class="special-overlay">
-                        <div class="special-tag">🎉 Party Pack</div>
-                        <h3>Party Snack Combo</h3>
-                        <p>50 pcs mixed patties, samosa & puffs for ₹999</p>
-                        <button class="btn btn-primary btn-sm" onclick="addToCart('Party Snack Combo', 999, 'images/patties.png')">
-                            <i class="fas fa-plus"></i> Add to Bag
-                        </button>
-                    </div>
-                </div>
-                <div class="special-card animate-on-scroll">
-                    <img src="images/cookies.png" alt="Cookie Gift Box">
-                    <div class="special-overlay">
-                        <div class="special-tag">🎁 Gift Box</div>
-                        <h3>Premium Cookie Gift Box</h3>
-                        <p>Beautiful gift box with 500g assorted premium cookies</p>
-                        <button class="btn btn-primary btn-sm" onclick="addToCart('Cookie Gift Box', 450, 'images/cookies.png')">
-                            <i class="fas fa-plus"></i> Add to Bag
-                        </button>
-                    </div>
-                </div>
-            </div>
+    <footer class="footer"><div class="container">
+        <div class="footer-logo"><span class="fp">Edition</span> Cake</div>
+        <div class="footer-tag">Fresh & Tasty — Sultanpuri, Delhi</div>
+        <div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#catalog">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+        <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/919971975118" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fas fa-map-marker-alt"></i></a>
+            <a href="tel:+919971975118"><i class="fas fa-phone-alt"></i></a>
         </div>
-    </section>
+        <div class="footer-copy">&copy; 2024 Edition Cake™ — All Rights Reserved. Made with ❤️ in Delhi</div>
+    </div></footer>
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="gallery">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <div class="section-label center">
-                    <span class="label-line"></span>
-                    <span>Gallery</span>
-                    <span class="label-line"></span>
-                </div>
-                <h2 class="section-title center">A Feast for <span class="highlight">Your Eyes</span></h2>
-                <p class="section-desc">A glimpse into our bakery world — from our kitchen to your table</p>
-            </div>
-            <div class="gallery-grid animate-on-scroll">
-                <div class="gallery-item gallery-item-tall" onclick="openLightbox(this)">
-                    <img src="images/shop-front.jpg" alt="Bakewell Shop Front">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Our Shop</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/barbie-cake.png" alt="Designer Cake">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Designer Cakes</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/patties.png" alt="Fresh Patties">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Fresh Patties</span>
-                    </div>
-                </div>
-                <div class="gallery-item gallery-item-wide" onclick="openLightbox(this)">
-                    <img src="images/cake-display.png" alt="Cake Display">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Cake Collection</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/cookies.png" alt="Cookies">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Premium Cookies</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/bread.png" alt="Fresh Bread">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Fresh Bread</span>
-                    </div>
-                </div>
-                <div class="gallery-item gallery-item-tall" onclick="openLightbox(this)">
-                    <img src="images/chocolate-cake.png" alt="Chocolate Cake">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Chocolate Cake</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/samosa.png" alt="Samosa & Kachori">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Samosa & Kachori</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/interior.png" alt="Bakery Interior">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Our Interior</span>
-                    </div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="images/snacks-display.jpg" alt="Snacks Display">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus"></i>
-                        <span>Snacks Corner</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lightbox -->
-    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <button class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
-        <button class="lightbox-prev" onclick="event.stopPropagation(); lightboxNav(-1)"><i class="fas fa-chevron-left"></i></button>
-        <img id="lightbox-img" src="" alt="Gallery Image">
-        <button class="lightbox-next" onclick="event.stopPropagation(); lightboxNav(1)"><i class="fas fa-chevron-right"></i></button>
-        <div id="lightbox-caption" class="lightbox-caption"></div>
-    </div>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <div class="section-label center">
-                    <span class="label-line"></span>
-                    <span>Testimonials</span>
-                    <span class="label-line"></span>
-                </div>
-                <h2 class="section-title center">What Our <span class="highlight">Customers</span> Say</h2>
-            </div>
-            <div class="testimonials-slider animate-on-scroll">
-                <div class="testimonials-track" id="testimonials-track">
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">"Best bakery in Kota! Their chocolate truffle cake is absolutely divine. We order from Bakewell for every family celebration. The quality and taste never disappoints!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">RS</div>
-                            <div>
-                                <h4>Rajesh Sharma</h4>
-                                <span>Regular Customer</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">"The patties here are to die for! Hot, crispy and perfectly spiced. My kids love the pizzzz puffs. Bakewell has become our go-to snack stop in Kota."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">PM</div>
-                            <div>
-                                <h4>Priya Meena</h4>
-                                <span>Food Blogger</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">"Ordered a custom Barbie cake for my daughter's birthday and it was stunning! The team was very cooperative and the cake tasted as good as it looked. Highly recommended!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">AK</div>
-                            <div>
-                                <h4>Anita Kumawat</h4>
-                                <span>Kota, Rajasthan</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-                        </div>
-                        <p class="testimonial-text">"Being a coaching student in Kota, Bakewell is my comfort place. Affordable, tasty, and the staff is always friendly. Their samosas and cold coffee are my favourites!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">VG</div>
-                            <div>
-                                <h4>Vikash Gupta</h4>
-                                <span>Student, IIT Aspirant</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">"Bakewell never fails to amaze us. We ordered 200 patties and samosas for our office party and everything was fresh, on time, and absolutely delicious. Best bulk orders in Kota!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">SK</div>
-                            <div>
-                                <h4>Sunil Khandelwal</h4>
-                                <span>Business Owner</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-nav">
-                    <button class="testimonial-btn" onclick="slideTestimonials(-1)"><i class="fas fa-arrow-left"></i></button>
-                    <div class="testimonial-dots" id="testimonial-dots"></div>
-                    <button class="testimonial-btn" onclick="slideTestimonials(1)"><i class="fas fa-arrow-right"></i></button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Banner -->
-    <section class="cta-banner">
-        <div class="container">
-            <div class="cta-content animate-on-scroll">
-                <div class="cta-text">
-                    <h2>Want a Custom Cake for Your Special Day?</h2>
-                    <p>Photo cakes, designer cakes, theme cakes — we bring your imagination to life! Place your order at least 24 hours in advance.</p>
-                </div>
-                <div class="cta-actions">
-                    <a href="https://wa.me/919521176400?text=Hi%20Bakewell!%20I%20want%20to%20order%20a%20custom%20cake" class="btn btn-whatsapp" target="_blank">
-                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
-                    </a>
-                    <a href="https://www.swiggy.com/city/kota/bakewell-bakers-talwandi-sector-1-talwandi-rest391438" class="btn btn-swiggy" target="_blank">
-                        <i class="fas fa-motorcycle"></i> Order on Swiggy
-                    </a>
-                    <a href="https://www.zomato.com/kota/new-bakewell-bakers-1-talwandi" class="btn btn-zomato" target="_blank">
-                        <i class="fas fa-utensils"></i> Order on Zomato
-                    </a>
-                    <a href="tel:+919521176400" class="btn btn-outline-light">
-                        <i class="fas fa-phone-alt"></i> Call Us
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <div class="section-label center">
-                    <span class="label-line"></span>
-                    <span>Contact Us</span>
-                    <span class="label-line"></span>
-                </div>
-                <h2 class="section-title center">Visit Us or <span class="highlight">Get in Touch</span></h2>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-info animate-on-scroll">
-                    <div class="contact-card">
-                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-                        <div>
-                            <h4>Our Location</h4>
-                            <p>1-C-5, Commerce College Road,<br>Near Sacred Heart School, Talwandi,<br>Kota, Rajasthan 324005</p>
-                        </div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
-                        <div>
-                            <h4>Working Hours</h4>
-                            <p>Mon - Sun: 8:00 AM – 10:00 PM<br><span class="open-badge">Open Now</span></p>
-                        </div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-                        <div>
-                            <h4>Call Us</h4>
-                            <p><a href="tel:+919521176400">+91 95211 76400</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                        <div>
-                            <h4>Email</h4>
-                            <p><a href="mailto:hello@bakewellkota.com">hello@bakewellkota.com</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-order-btns">
-                        <a href="https://www.swiggy.com/city/kota/bakewell-bakers-talwandi-sector-1-talwandi-rest391438" class="btn btn-swiggy btn-sm" target="_blank">
-                            <i class="fas fa-motorcycle"></i> Swiggy
-                        </a>
-                        <a href="https://www.zomato.com/kota/new-bakewell-bakers-1-talwandi" class="btn btn-zomato btn-sm" target="_blank">
-                            <i class="fas fa-utensils"></i> Zomato
-                        </a>
-                        <a href="https://wa.me/919521176400" class="btn btn-whatsapp btn-sm" target="_blank">
-                            <i class="fab fa-whatsapp"></i> WhatsApp
-                        </a>
-                    </div>
-                    <div class="contact-socials">
-                        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                        <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link" title="Google Maps"><i class="fas fa-map-marked-alt"></i></a>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper animate-on-scroll">
-                    <form id="contact-form" class="contact-form" onsubmit="handleContactForm(event)">
-                        <h3>Send us a Message</h3>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="contact-name">Your Name</label>
-                                <input type="text" id="contact-name" placeholder="Enter your name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="contact-phone">Phone Number</label>
-                                <input type="tel" id="contact-phone" placeholder="+91 XXXXX XXXXX" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-subject">Subject</label>
-                            <select id="contact-subject" required>
-                                <option value="">Select a topic</option>
-                                <option value="cake-order">Custom Cake Order</option>
-                                <option value="bulk-order">Bulk / Party Order</option>
-                                <option value="feedback">Feedback</option>
-                                <option value="complaint">Complaint</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-message">Your Message</label>
-                            <textarea id="contact-message" rows="4" placeholder="Tell us what you need..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">
-                            <i class="fas fa-paper-plane"></i> Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-            <!-- Map -->
-            <div class="contact-map animate-on-scroll">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.5!2d75.8648!3d25.1765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396f85c5a5555555%3A0x1234567890abcdef!2s1-C-5%2C%20Commerce%20College%20Rd%2C%20Talwandi%2C%20Kota%2C%20Rajasthan%20324005!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
-                    width="100%" 
-                    height="400" 
-                    style="border:0; border-radius: 20px;" 
-                    allowfullscreen="" 
-                    loading="lazy"
-                    title="Bakewell Bakery - 1-C-5, Commerce College Road, Talwandi, Kota">
-                </iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <span class="logo-icon">🍰</span>
-                        <div>
-                            <span class="logo-name">Bakewell</span>
-                            <span class="logo-tagline">Bakery & Fast Food</span>
-                        </div>
-                    </div>
-                    <p>Crafting moments of joy with freshly baked goodness since 2010. Kota's most loved bakery for cakes, patties, and more.</p>
-                    <div class="footer-socials">
-                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
-                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
-                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Menu</a></li>
-                        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
-                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Popular Items</h4>
-                    <ul>
-                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Chocolate Truffle Cake</a></li>
-                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Veg Patties</a></li>
-                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Assorted Cookies</a></li>
-                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Samosa</a></li>
-                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Custom Cakes</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4>Get in Touch</h4>
-                    <div class="footer-contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>1-C-5, Commerce College Road, Near Sacred Heart School, Talwandi, Kota, Rajasthan 324005</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <i class="fas fa-phone-alt"></i>
-                        <span>+91 95211 76400</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <i class="fas fa-clock"></i>
-                        <span>8:00 AM – 10:00 PM</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>hello@bakewellkota.com</span>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Bakewell Bakery & Fast Food, Kota. All Rights Reserved.</p>
-                <p class="footer-made">Made with <i class="fas fa-heart"></i> in Kota, Rajasthan</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Back to Top -->
-    <button id="back-to-top" class="back-to-top" onclick="scrollToTop()">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- Toast Notification -->
-    <div id="toast" class="toast">
-        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
-        <div class="toast-content">
-            <span class="toast-title">Added to Bag!</span>
-            <span class="toast-msg" id="toast-msg"></span>
-        </div>
-    </div>
-
+    <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
     <script src="script.js"></script>
 </body>
 </html>
